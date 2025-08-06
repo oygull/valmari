@@ -1,0 +1,110 @@
+.header{
+  width: 100%;
+  padding: 10px 0;
+  border-bottom: 1px solid #55A63080;
+}
+
+.headerInner{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logoBox{
+    width: 226px;
+    height: 63px;
+}
+
+.headerWrap{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 60px;
+}
+
+.socialLinks{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 26px;
+}
+
+.callLink{
+  font-size: 25px;
+  line-height: 26px;
+  color: var(--text-color);
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 22px;
+  text-decoration: none;
+}
+
+.callLink img{
+  width: 28px;
+  height: 28px;
+}
+
+.socialLink img{
+  width: 28px;
+  height: 28px;
+}
+
+.langDrop{
+  position: relative;
+  cursor: pointer;
+}
+
+
+.langDropBtn{
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 14px;
+}
+
+.flagImg{
+  width: 41px;
+}
+
+.langDropList{
+  position: absolute;
+  top: 50px;
+  left: -20px;
+  width: 140px;
+  border-radius: 10px;
+  background-color: white;
+  z-index: 1001;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+.miniFlagImg{
+  width: 20px;
+}
+
+.langDropItem{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 10px;
+  padding: 12px;
+  border-bottom: 1px solid rgb(213, 213, 213);
+}
+
+.langDropItem:last-child{
+  border-bottom: none;
+}
+
+.langDropItem p{
+  font-size: 12px;
+  color: var(--text-color);
+}
+
+a{
+  text-decoration: none;
+}

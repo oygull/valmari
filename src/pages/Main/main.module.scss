@@ -1,0 +1,131 @@
+.hero{
+  width: 100%;
+  background-color: #ECFFEB;
+}
+
+.heroInner{
+  display: flex;
+  flex-direction: row;
+  padding: 28px 0 18px 0  ;
+  align-items: center;
+}
+
+.heroInnerContent{
+  max-width: 590px;
+  display: flex;
+  flex-direction: column;
+}
+
+.heroInnerImg{
+  max-width: 681px;
+  z-index: 100;
+}
+
+.heroInnerSubText{
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+}
+
+.heroInnerContent h2{
+  font-size: 65px;
+  line-height: 65px;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.heroBtnBox{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 20px;
+}
+
+.heroBtn{
+  width: 285px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 66px;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 26px;
+  border: none;
+}
+
+.heroText{
+  max-width: 420px;
+  font-size: 20px;
+  line-height: 23px;
+  margin-bottom: 57px;
+}
+
+.heroBtn:nth-child(1){
+  color: #FFF;
+  background-color: var(--primary-color);
+}
+
+.heroBtn:nth-child(2){
+  background-color: transparent;
+  color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+}
+
+.heroBottom{
+  width: 1200px;
+  background-color: #FFF;
+  box-shadow: -2px 2px 20px 0px #42424226;
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  transform: translate(-50%, 0);
+  padding: 54px 50px;
+  z-index: 1001;
+  border-radius: 4px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 120px;
+}
+
+.heroBottomItem{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 15px;
+}
+
+.heroBottomItem h4{
+  font-size: 45px;
+  line-height: 45px;
+  color: var(--primary-color);
+  font-weight: 700;
+}
+
+.heroBottomItem p{
+  font-size: 23px;
+  line-height: 28px;
+  text-align: center;
+}
+
+.courses{
+  position: relative;
+  padding-top: 363px;
+}
+
+.mainBg{
+  width: 1064px;
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.coursesTitle{
+  text-align: center;
+  font-size: 35px;
+  font-weight: 600;
+  margin-bottom: 70px;
+}

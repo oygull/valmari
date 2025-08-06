@@ -1,0 +1,144 @@
+.courses{
+  position: relative;
+  padding: 0 30px;
+  margin-bottom: 70px;
+}
+.coursesItem{
+  position: relative;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0px 4px 30px 0px #0000000D;
+  border: 1px solid rgba(241, 241, 241, 0.634);
+  transition: all 0.3s ease;
+}
+
+.coursesItem:hover{
+  transition: all 0.3s ease;
+  transform: translateY(-10px) !important;
+}
+
+.courseContent{
+  width: 100%;
+  padding: 16px;
+}
+
+.courseTop{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.courseTop p{
+  font-size: 18px;
+  line-height: 22px;
+  margin-bottom: 4px;
+  opacity: 80%;
+}
+
+.itemTitle{
+  font-size: 30px;
+  line-height: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.courseFormat{
+  display: inline-block;
+  padding: 8px 33px;
+  border-radius: 9px;
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: 600;
+  color: #ffffffb8;
+  margin-bottom: 24px;
+}
+
+.courseDate{
+  font-size: 20px;
+  line-height: 20px;
+  font-weight: 600;
+}
+
+.courseBody{
+  display: flex;
+  flex-direction: row;
+  column-gap: 17px;
+  align-items: flex-end;
+  margin-bottom: 60px;
+}
+
+.courseBody p{
+  max-width: 130px;
+  font-size: 15px;
+  opacity: 80%;
+  line-height: 19px;
+  max-height: 104px;
+}
+
+.courseLine{
+  width: 2px;
+  height: 104px;
+}
+
+.courseBody img{
+  width: 130px ;
+  height: 159px;
+  object-fit: contain;
+}
+
+.courseBodyInner{
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  column-gap: 9px;
+}
+
+.coursePlaces{
+  font-size: 18px;
+  line-height: 20px;
+  opacity: 80%;
+  margin-bottom: 20px;
+}
+
+.courseBtns{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.courseBtns button{
+  cursor: pointer;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  line-height: 26px;
+  font-weight: 600;
+  border: none;
+}
+
+.courseBtns button:nth-child(1){
+  color: #FFF;
+}
+
+.navBtns{
+  position: absolute;
+  top: 38%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navBtns button{
+  cursor: pointer;
+  border: none;
+  background-color: transparent;
+}
